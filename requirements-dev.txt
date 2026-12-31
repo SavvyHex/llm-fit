@@ -1,0 +1,2 @@
+# Optional: the test suite is plain unittest and needs nothing, but pytest runs it too.
+pytest>=7

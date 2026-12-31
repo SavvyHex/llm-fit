@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+venv/
+.venv/
+
+# llm-fit output
+.llm-fit/
+leaderboard.html
+results-*.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
